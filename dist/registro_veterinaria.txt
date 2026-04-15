@@ -1,0 +1,13 @@
+----------------------------------------
+Fecha y hora: 14/04/2026 20:23:41
+Nombre de la mascota: pinky
+Nombre del dueño: guille
+Edad de la mascota: 5
+Motivo de consulta: probar suistema
+Servicio: Baño
+Peso: 20 kg
+Raza: salchicha mamado
+Teléfono: 0994231293
+Costo base: 50000 Gs.
+IVA 10% incluido
+Costo total: 55000 Gs.
